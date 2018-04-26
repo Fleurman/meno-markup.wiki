@@ -1,0 +1,1 @@
+The Meno only use these 9 characters `[ ] - : ; < > ^ _`
