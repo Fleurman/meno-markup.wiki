@@ -1,8 +1,8 @@
-* Meno Wiki
-* Language
-  * Blocs
-  * Inlines
-  * Miscs
-* Script
- * Internals
- * CSS
+* [Meno Wiki](https://github.com/Fleurman/meno-markup/wiki)
+* [Language](https://github.com/Fleurman/meno-markup/wiki/Language)
+  * [Blocs](https://github.com/Fleurman/meno-markup/wiki/Blocs)
+  * [Inlines](https://github.com/Fleurman/meno-markup/wiki/Inlines)
+  * [Miscs](https://github.com/Fleurman/meno-markup/wiki/Miscs)
+* [Script](https://github.com/Fleurman/meno-markup/wiki/Script)
+ * [Internals](https://github.com/Fleurman/meno-markup/wiki/Internals)
+ * [CSS](https://github.com/Fleurman/meno-markup/wiki/CSS)
