@@ -1,0 +1,1 @@
+A bloc begin with a tag on a newline
